@@ -1,6 +1,6 @@
 # Triple Chantilly - Cafeteria
 
-## Descripcion dle proyecto
+## Descripcion del proyecto
 
 Pagina web moderna y funcional para una cafeteria que se llama Triple Chantilly.
 

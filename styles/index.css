@@ -197,3 +197,77 @@ body {
   border: 1px solid #4f4f4f;
   border-radius: 2px;
 }
+
+.footer {
+  background-color: #d35722;
+  color: #ffffff;
+  padding: 60px 80px 40px 80px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-circle {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  background-color: #e96e3a;
+  border-radius: 50%;
+  top: -128px;
+  left: -128px;
+  z-index: 1;
+}
+
+.footer-logo {
+  width: 105px;
+  height: 39px;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-social {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-social-title {
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0 0 16px 0;
+}
+
+.footer-social-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-social-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  transition: color 0.3s ease;
+}
+
+.footer-social-link:hover {
+  color: #ffd6c5;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-copyright {
+  position: absolute;
+  bottom: 40px;
+  left: 80px;
+  margin: 0;
+  font-size: 16px;
+}
