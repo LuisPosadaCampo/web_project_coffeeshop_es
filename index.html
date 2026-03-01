@@ -55,7 +55,33 @@
       </div>
     </header>
 
-    <main class="content"></main>
+    <main class="content">
+      <section id="reserva" class="reservation">
+        <h2 class="reservation-title">Reservar una mesa</h2>
+
+        <form class="reservation-form">
+          <fieldset class="reservation-form"></fieldset>
+
+          <label class="reservation-label">Nombre </label>
+            <input type="text" class="reservation-input" placeholder="Nombre" required />
+
+            <label class="reservation-label">Número de comensales </label>
+            <input type="number" class="reservation-input" placeholder="1-8" required />
+
+            <label class="reservation-label">Fecha y hora </label>
+            <input type="datetime-local" class="reservation-input" required />
+
+            <button type="submit" class="reservation-button">Reservar una mesa</button>
+
+            <label class="reservation-checkbox-label">
+              <input type="checkbox" class="reservation-checkbox" required />
+              Acepto los términos de uso
+            </label>
+
+          </fieldset>
+        </form>
+      </section>
+    </main>
 
     <footer class="footer"></footer>
   </body>
