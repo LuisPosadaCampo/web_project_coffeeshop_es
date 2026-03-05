@@ -24,6 +24,6 @@ Pie de pagina informativo: Contiene redes sociales y enlaces.
 
 Confirmacion de reserva: Añadir alguna ventana que aparezca despues de realizar una reserva confirmando que esta se realizo con exito.
 
-Modo oscuro: Implementar una opcion para cambiar la pagina a tema oscuro ya que perosnas pueden tener esta preferencia.
+Modo oscuro: Implementar una opcion para cambiar la pagina a tema oscuro ya que personas pueden tener esta preferencia.
 
 Menú virtual: Añadir un repertorio de imagenes de los productos que se venden, para que las personas puedan visualizar los distintos productos.
